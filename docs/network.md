@@ -1,5 +1,17 @@
 # DNS、路由、端口与 HTTP
 
+## 先试一条 · localhost 指向谁
+
+```bash
+getent hosts localhost
+```
+
+通过本机系统的地址簿查询 localhost。127.0.0.1 和 ::1 都是回到当前机器的地址。开发机里的 localhost 通常指开发机自己。
+
+[需要先补基础？01 · 第一次打开终端](./start.md)
+
+## 本章要解决的问题
+
 域名先解析为 IP，路由决定从哪个接口发包。TCP 提供有序字节流，UDP 按数据报传输。HTTP 建立在应用层，HTTPS 还涉及 TLS。
 
 ## 本机服务打不开

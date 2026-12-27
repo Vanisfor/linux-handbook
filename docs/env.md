@@ -1,5 +1,17 @@
 # PATH、包管理与 Python
 
+## 先试一条 · python3 会启动哪个文件
+
+```bash
+command -v python3
+```
+
+-v 让 Shell 展示找到的入口。看到 /usr/bin/python3 说明找到了系统路径，若无输出，先检查当前机器和 PATH。
+
+[需要先补基础？05 · pip、Jinja2 和多个 Python](./python-check.md)
+
+## 本章要解决的问题
+
 同名程序可能来自系统、虚拟环境或用户目录。先查实际解释器，再决定依赖装在哪。不要替换系统 Python。
 
 ## 找不到 pip 或 Jinja2

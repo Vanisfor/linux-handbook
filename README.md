@@ -2,6 +2,15 @@
 
 [在线阅读](https://vanisfor.github.io/linux-handbook/) · GNU/Linux 与 Bash 中文练习册。使用 Node 22，运行 npm ci 后执行 npm run dev。本地验证用 npm run build。
 
+## 零基础入门
+
+- [01 · 第一次打开终端](docs/start.md)
+- [02 · 建目录、找文件、复制和改名](docs/walk.md)
+- [03 · 从日志中找到失败的样本](docs/logs.md)
+- [04 · apt：查找、安装和管理工具](docs/apt.md)
+- [05 · pip、Jinja2 和多个 Python](docs/python-check.md)
+- [06 · 第一次从 HDFS 取一份清单](docs/first-hdfs.md)
+
 ## 系统基础
 
 - [Linux、内核与发行版](docs/system.md)

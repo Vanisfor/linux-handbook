@@ -9,9 +9,10 @@ title: Linux 工作手册
 <div class="lh-hero">
 <h1>Linux 工作手册</h1>
 <p>从终端到批次验收。</p>
-<div><a class="lh-pill" href="./system.html">开始阅读</a><a class="lh-more" href="./lab.html">跑一次 JSONL 质检 ›</a></div>
+<div><a class="lh-pill" href="./start.html">从零开始</a><a class="lh-more" href="./lab.html">跑一次 JSONL 质检 ›</a></div>
 </div>
 <div class="lh-band">
+<nav class="lh-lessons" aria-label="零基础入门"><a href="./start.html">01 · 第一次打开终端</a><a href="./walk.html">02 · 建目录、找文件、复制和改名</a><a href="./logs.html">03 · 从日志中找到失败的样本</a><a href="./apt.html">04 · apt：查找、安装和管理工具</a><a href="./python-check.html">05 · pip、Jinja2 和多个 Python</a><a href="./first-hdfs.html">06 · 第一次从 HDFS 取一份清单</a></nav>
 <div class="lh-wrap">
 <h2>目录</h2>
 <div class="lh-grid">
@@ -87,4 +88,8 @@ title: Linux 工作手册
 .lh .lh-grid{grid-auto-flow:column;grid-template-rows:auto auto;align-items:stretch}
 .lh-grid .lh-col{display:contents}
 @media(max-width:700px){.lh .lh-grid{grid-auto-flow:row;grid-template-rows:none}}
+.lh-lessons{max-width:980px;margin:auto;padding:40px 24px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
+.lh .lh-lessons a{color:var(--blue);padding:10px 0;font-size:16px;border-bottom:1px solid var(--line)}
+.lh-lessons a:hover{text-decoration:underline}
+@media(max-width:700px){.lh-lessons{grid-template-columns:1fr;padding:20px 16px 0}}
 </style>
