@@ -1,5 +1,7 @@
 ---
 layout: page
+sidebar: false
+aside: false
 title: Linux 工作手册
 ---
 
